@@ -1,0 +1,52 @@
+# IDE配置文件
+.idea/
+*.iml
+
+# STM32编译产物
+**/MDK-ARM/**/*.o
+**/MDK-ARM/**/*.d
+**/MDK-ARM/**/*.crf
+**/MDK-ARM/**/*.axf
+**/MDK-ARM/**/*.hex
+**/MDK-ARM/**/*.map
+**/MDK-ARM/**/*.htm
+**/MDK-ARM/**/*.dep
+**/MDK-ARM/**/*.lnp
+**/MDK-ARM/**/*.sct
+**/MDK-ARM/**/*.lst
+*.uvguix.*
+*.uvoptx
+*.uvgui.*
+
+# 人脸识别数据和训练模型
+face_dataset/
+trainer/
+sample_*.jpg
+
+# 临时文件
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Python相关
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
